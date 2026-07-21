@@ -1,0 +1,13 @@
+## .NET build output
+bin/
+obj/
+publish/
+*.user
+
+## Rider / VS
+.idea/
+.vs/
+
+## Local secrets / config overrides (do not commit real API keys)
+appsettings.*.local.json
+secrets.json
