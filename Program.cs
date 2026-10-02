@@ -96,6 +96,7 @@ app.MapPost("/adjudicate/modeltest/qwen3-4b-thinking", (HttpContext c, IHttpClie
 app.MapPost("/adjudicate/modeltest/deepseek-r1-8b", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/deepseek-r1-8b"));
 app.MapPost("/adjudicate/modeltest/gpt-oss-20b", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/gpt-oss-20b"));
 app.MapPost("/adjudicate/modeltest/gpt-oss-20b-high", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/gpt-oss-20b-high"));
+app.MapPost("/adjudicate/modeltest/qwen3-30b-a3b-thinking", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/qwen3-30b-a3b-thinking"));
 app.MapPost("/adjudicate/hybrid", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/hybrid"));
 
 app.Run();
