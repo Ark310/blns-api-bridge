@@ -83,6 +83,18 @@ app.MapGet("/corpus/stats", (HttpContext c, IHttpClientFactory f) => Forward(c, 
 app.MapGet("/search", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Get, "/search"));
 app.MapPost("/adjudicate", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate"));
 app.MapPost("/adjudicate/fast", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fast"));
+app.MapPost("/adjudicate/fastv2", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv2"));
+app.MapPost("/adjudicate/fastv3", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv3"));
+app.MapPost("/adjudicate/fastv4", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4"));
+app.MapPost("/adjudicate/fastv4.1", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4.1"));
+app.MapPost("/adjudicate/fastv4.2", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4.2"));
+app.MapPost("/adjudicate/fastv4.3", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4.3"));
+app.MapPost("/adjudicate/fastv4.4", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4.4"));
+app.MapPost("/adjudicate/fastv4.5", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/fastv4.5"));
+// Model tests: fastv4.4 run by a chosen model with thinking on (one route per model).
+app.MapPost("/adjudicate/modeltest/qwen3-4b-thinking", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/qwen3-4b-thinking"));
+app.MapPost("/adjudicate/modeltest/deepseek-r1-8b", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/deepseek-r1-8b"));
+app.MapPost("/adjudicate/modeltest/gpt-oss-20b", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/gpt-oss-20b"));
 app.MapPost("/adjudicate/hybrid", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/hybrid"));
 
 app.Run();
