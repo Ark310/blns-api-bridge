@@ -104,6 +104,8 @@ app.MapPost("/adjudicate/modeltest/modified-prompt-qwen3-8b", (HttpContext c, IH
 app.MapPost("/adjudicate/modeltest/fast5-gpt-oss-20b-low", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/fast5-gpt-oss-20b-low"));
 app.MapPost("/adjudicate/modeltest/fast5-qwen3-8b-nothink", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/fast5-qwen3-8b-nothink"));
 app.MapPost("/adjudicate/modeltest/fast5v2-gpt-oss-20b-low", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/fast5v2-gpt-oss-20b-low"));
+// PATTERN model test: whitelisted pattern of the listed entity + analysts' notes (no field checks).
+app.MapPost("/adjudicate/modeltest/pattern-gpt-oss-20b", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/modeltest/pattern-gpt-oss-20b"));
 app.MapPost("/adjudicate/hybrid", (HttpContext c, IHttpClientFactory f) => Forward(c, f, HttpMethod.Post, "/adjudicate/hybrid"));
 
 app.Run();
