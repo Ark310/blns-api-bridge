@@ -12,6 +12,10 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 > **Part of the BLNS story.** This bridge fronted the proof of concept in
 > **[blns-sanctions-screening-rag](https://github.com/Ark310/blns-sanctions-screening-rag)** from July to
 > October 2026. When the POC was productized as
@@ -39,6 +43,22 @@ exposes:
 
 The request and response contract is the engine's own: the bridge copies the query string, JSON body
 and API key through unchanged and returns the engine's status code and content.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+A screening engine that runs a local LLM on personal data should never listen on the network itself,
+yet other machines still had to call it. The machine already ran IIS, so the smallest safe answer was a
+thin .NET front door that forwards only named routes to the engine on loopback.
+
+## 📈 Impact
+
+- Kept the Python/LLM engine bound to `127.0.0.1` for its whole life (July to October 2026), with every reachable route listed explicitly in 111 lines of C#.
+- Carried the engine through 16 redeploys between 28 Sep and 5 Oct as the gate pipelines and the six-model bake-off were added, with a backup of the deployed build before each one.
+- Its limits (manual route edits, an optional key) shaped the product's replacement: Caddy behind Cloudflare with mandatory per-client API keys in ClearScreen.
+
+`.NET 8 · IIS` · `16 redeploys` · `26 allow-listed routes`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -186,3 +206,11 @@ Designed and built by Abdul Raqeeb Khatri, with Claude Code and Codex as AI pair
 ## License
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Abdul Raqeeb Khatri.
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [ClearScreen](https://github.com/Ark310/clearscreen) · [BLNS Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Local LLM Setup](https://github.com/Ark310/local-llm-setup)
+<!-- showcase:footer:end -->
