@@ -11,3 +11,9 @@ publish/
 ## Local secrets / config overrides (do not commit real API keys)
 appsettings.*.local.json
 secrets.json
+
+## Portfolio build: never commit deployed builds, IIS output or real settings
+appsettings.Production.json
+web.config
+*.zip
+logs/
