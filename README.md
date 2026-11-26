@@ -212,5 +212,5 @@ MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Abdul Raqeeb Khatri.
 
 <p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
 
-**Related projects:** [ClearScreen](https://github.com/Ark310/clearscreen) · [BLNS Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Local LLM Setup](https://github.com/Ark310/local-llm-setup)
+**Related projects:** [ClearScreen (pseudonym)](https://github.com/Ark310/clearscreen) · [BLNS: Sanctions Screening R&D](https://github.com/Ark310/blns-sanctions-screening-rag) · [Local LLM Setup](https://github.com/Ark310/local-llm-setup)
 <!-- showcase:footer:end -->
