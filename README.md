@@ -16,9 +16,9 @@
 > 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
 <!-- showcase:banner:end -->
 
-> **Part of the BLNS story.** This bridge fronted the proof of concept in
+> **Part of the BLNS story.** This bridge fronted the R&D (a proof of concept) in
 > **[blns-sanctions-screening-rag](https://github.com/Ark310/blns-sanctions-screening-rag)** from July to
-> October 2026. When the POC was productized as
+> October 2026. When the R&D became its production-ready version,
 > **[ClearScreen](https://github.com/Ark310/clearscreen)**, the bridge was **replaced by Caddy behind
 > Cloudflare** (HTTPS with an origin certificate, mandatory per-client API keys). It is kept here as a
 > small, self-contained example of the pattern.
